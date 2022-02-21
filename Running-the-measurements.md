@@ -41,7 +41,23 @@ sh interpolate_differential_full_all_2018.sh
 ```
 
 # Computing the uncertainties for theory predictions in differential bins
-This step is used to compute the pdf and QCD uncertainties in differential bins. This is gen-level computation and remains similar across the years. Hence, 2018 numbers can be used for either or full Run2 purposes. This is done by the script [interpolate_differential_pred.py](https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/interpolate_differential_pred.py) using the following commandline e.g. for `mass4l` observable:
+This step is used to compute the pdf and QCD uncertainties in differential bins. This is gen-level computation and remains similar across the years. Hence, 2018 numbers can be used for either year or for full Run2 purposes. This is done by the script [getUnc_Unc.py](https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/getUnc_Unc.py). **Note:** For N(jets) observable, currently the [getUnc_njets_Unc.py](https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/getUnc_njets_Unc.py) script is used, however, later we will merge it in the first macro. This step is done with following command line, e.g. for `mass4l` observable:
+```
+nohup python -u getUnc_Unc.py -l -q -b --obsName="mass4l" --obsBins="|105.0|140.0|" --year="2018" >& unc_mass4l_2018.unc &
+```
+For the various observables, following macro can be used:
+```
+sh doAllUnc_2018.sh
+```
+
+
+
+
+
+
+
+
+[interpolate_differential_pred.py](https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/interpolate_differential_pred.py) using the following commandline e.g. for `mass4l` observable:
 ```
 nohup python -u interpolate_differential_pred.py --obsName="mass4l" --obsBins="|105.0|140.0|"  --year="2018" >& pred_interpolation_mass4l_2018.txt &
 ```
