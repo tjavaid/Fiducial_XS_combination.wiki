@@ -14,7 +14,7 @@ sh doAllEffs_channels_2016.sh
 sh doAllEffs_channels_2017.sh
 sh doAllEffs_channels_2018.sh
 ```
-**Note:** The `efficiencyFactors.py` script can additionally produce fits for the true Higgs and fake components with additional arguments `--doFit --doPlots` to the command lines whose output fit plots in differential bins corresponding to the production modes of Higgs are stored in `Eff_plots_{year}/{obsName}` directory. 
+**Note:** The `efficiencyFactors.py` script can additionally produce fits for Higgs signal and fake components with additional arguments `--doFit --doPlots` to the command lines whose output fit plots in differential bins corresponding to the production modes of Higgs are stored in `Eff_plots_{year}/{obsName}` directory. 
 
 ## Merging the channel outputs
 Once the efficiencies, acceptances and other correction factors are computed per channel, then next step is to combine the channels' output to a single output file. This can be done using the a dedicated script [collectInputs.py](https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/collectInputs.py). This is used as follows:
