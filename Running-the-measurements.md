@@ -28,3 +28,24 @@ sh collectInputs_2017.sh
 sh collectInputs_2018.sh
 ```
 
+## Interpolations for `m(H)=125.38 GeV`
+The centrally available samples are available corresponding to Higgs masses `124,125,126 GeV`. However, the cross section measurements are performed for `m(H)=125.38 GeV`. As recommended by `HComb` acceptances computed for `124,125,126 GeV` mass points are interpolated to extract the ones corresponding to `m(H)=125.38 GeV` to be used for the later steps of the measurements. This is done by the script [interpolate_differential_full.py](https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/interpolate_differential_full.py) with following commandlines:
+```
+nohup python -u interpolate_differential_full.py --obsName="mass4l" --obsBins="|105.0|140.0|"  --year="2018" >& full_interpolation_mass4l_2018.txt &
+```
+For the various observables in years, such interpolations can be done by following bash commands:
+```
+sh interpolate_differential_full_all_2016.sh
+sh interpolate_differential_full_all_2017.sh
+sh interpolate_differential_full_all_2018.sh
+```
+
+# Computing the uncertainties for theory predictions in differential bins
+This step is used to compute the pdf and QCD uncertainties in differential bins. This is gen-level computation and remains similar across the years. Hence, 2018 numbers can be used for either or full Run2 purposes. This is done by the script [interpolate_differential_pred.py](https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/interpolate_differential_pred.py) using the following commandline e.g. for `mass4l` observable:
+```
+nohup python -u interpolate_differential_pred.py --obsName="mass4l" --obsBins="|105.0|140.0|"  --year="2018" >& pred_interpolation_mass4l_2018.txt &
+```
+For several observables in differential bins following macro can be used:
+```
+sh interpolate_differential_pred_all_2018.sh
+```
