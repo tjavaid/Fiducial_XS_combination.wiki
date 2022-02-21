@@ -47,7 +47,7 @@ This step is used to compute the pdf and QCD uncertainties in differential bins.
 ```
 nohup python -u getUnc_Unc.py -l -q -b --obsName="mass4l" --obsBins="|105.0|140.0|" --year="2018" >& unc_mass4l_2018.unc &
 ```
-For the various observables, following macro can be used:
+For the various observables, [following macro](https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/doAllUnc_2018.sh) can be used:
 ```
 sh doAllUnc_2018.sh
 ```
