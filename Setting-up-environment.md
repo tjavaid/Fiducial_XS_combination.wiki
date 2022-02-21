@@ -24,4 +24,7 @@ Once the the release is compiled. Then take the combine version of code:
 cd $CMSSW_BASE/src/
 git clone -b CMSSW_10_X_Combine git@github.com:vukasinmilosevic/Fiducial_XS.git
 ```
-
+One additional set of models is needed in order to run the combine step. The model are taken into combine package as:
+```
+cp /afs/cern.ch/user/v/vmilosev/public/HZZ4l_models/* $CMSSW_BASE/src/HiggsAnalysis/CombinedLimit/python/
+```
