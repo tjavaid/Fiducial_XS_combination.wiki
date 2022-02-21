@@ -1,0 +1,2 @@
+# Full Run 2 combine measurement differential cross sections
+In the documentation, Higgs differential cross section measurements's instructions are described with command lines. Measurements are done with CMSSW_10_2_13 which is the latest recommended release for Higgs combine tool. 
