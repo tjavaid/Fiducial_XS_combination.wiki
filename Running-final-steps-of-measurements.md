@@ -1,0 +1,18 @@
+Once all ingredient are in place, we can run for final steps for measurements. This is done by using [runHZZFiducialXS.py](https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/runHZZFiducialXS.py) script which triggers the necessary commandlines. Final steps starts from taking the datacards (which should be updated with the latest information on nuisances) and makes combination of those. Later it produces the workspace and runs the multi-dimensional fits and likelihood scans for cross section measurements in the differential bins. 
+Final plots of the measurement, are also the output of this step which can be run by following command e.g. for an individual year:
+```
+nohup python -u runHZZFiducialXS.py --obsName="mass4l" --obsBins="|105.0|140.0|"  --calcSys --era="2018"  >& log_mass4l_2018.txt &
+```
+And for full Run 2 measurement corresponding to a particular observable:
+```
+nohup python -u runHZZFiducialXS.py --obsName="mass4l" --obsBins="|105.0|140.0|"  --calcSys --era="Full"  >& log_mass4l_Full.txt & 
+```
+For a single year, e.g. for 2018, and for several observables,  we can use the macro [doAllObs_2018.sh] (https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/doAllObs_2018.sh) as:
+```
+sh doAllObs_2018.sh
+```
+For full Run 2 and various observables, we can use the macro [doAllObs_Full.sh](https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/doAllObs_Full.sh)
+```
+sh doAllObs_Full.sh
+```
+
