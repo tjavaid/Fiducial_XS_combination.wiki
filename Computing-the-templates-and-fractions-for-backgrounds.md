@@ -10,6 +10,6 @@ And for various observables [doAllTemplates_Full.sh](https://github.com/vukasinm
 ```
 sh doAllTemplates_Full.sh
 ```
-
+**Note:** The template maker script is updated to take into account new observables which can be run on UL samples. 
 
 
