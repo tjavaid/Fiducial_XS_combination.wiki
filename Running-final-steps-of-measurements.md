@@ -16,4 +16,4 @@ For full Run 2 and various observables, we can use the macro [doAllObs_Full.sh](
 sh doAllObs_Full.sh
 ```
 
-Output of this step are likelihood scans, asimov fits, differential yields and final differential measurements' plots which are stored in `plots_${era}/${obsName}` directory. For example, for `mass4l` if we run for `2018` year only, the output will be stored in `plots_2018/mass4l/`
+Output of this step are likelihood scans, asimov fits, differential yields and final differential measurements' plots which are stored in `plots_${era}/${obsName}` directory. For example, for `mass4l` if we run for `2018` year only, the output will be stored in `plots_2018/mass4l/`.
