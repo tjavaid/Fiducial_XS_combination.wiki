@@ -1,6 +1,11 @@
 ## Preparing the datacards and workspace 
 Corresponding to each `channel`, the datacards are updated with the corresponding `qqZZ`, `ggZZ` and `Z+X` background yields in `rate` line of the datacard. The yield is same for inclusive (single-binned) and differential (multi-binned) datacards corresponding to a decay channel. 
-The yields are extracted for each year using the script which takes as input the background sample information and their paths. 
+The yields are extracted for each year using the script `HZZPlots_80X_combine_{year}.py` in `rates_{year}` directory which takes as input the background sample information and their paths in `LoadData.py` in each year's directory. For 2018, it is run in `rates_2018` as:
+```
+python HZZPlots_80X_combine_2018.py
+```
+This is run for `mass4l` observable and its yields can also be used for differential observables' datacards. Output of this step are *txt files for each channel with the `qqZZ`, `ggZZ` and `Z+X` background yields.
+
 Additionally, the values of the nuisances as can be seen in the [datacard](https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/xs_125.0_1bin_2018/hzz4l_2e2muS_13TeV_xs_inclusive_bin0.txt) e.g. `CMS_eff_m` etc. currently corresponds to `rereco` and should be changed when moving to `UL`.  
 
 In the [createXSWorkspace.py](https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/createXSworkspace.py#L144-L283) script takes as input the information about Higgs `shape pararmeterization` corresponding to a decay channel and `year`. Currently, these correspond to `rereco` samples which should be updated wit `UL` params. Further for the `observed` cross section in the workspace, this script requires as input data file produced after running [createdata.C](https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/createdata.C) which mainly requires `passedFullSelection` on the observables.
