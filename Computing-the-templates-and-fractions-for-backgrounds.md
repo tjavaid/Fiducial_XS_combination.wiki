@@ -10,6 +10,7 @@ And for various observables [doAllTemplates_Full.sh](https://github.com/vukasinm
 ```
 sh doAllTemplates_Full.sh
 ```
-**Note:** The template maker script is updated to take into account new observables which can be run on UL samples. 
+**Note:** The template maker script takes as input `root` file(s) which carry the electron and muon fake rates histograms e.g. for `2018` [the file](https://github.com/vukasinmilosevic/Fiducial_XS/tree/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/templates_2018/Hist_Data_ptl3_WZremoved.root) which is currently corresponds to rereco version which should be updated with UL one(s). The file(s) is(are) meant to be existing in `templates_{year}` directory. 
+The script is updated to take into account new observables which can be run on UL samples. 
 
 
