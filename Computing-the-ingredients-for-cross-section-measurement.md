@@ -51,7 +51,7 @@ For the various observables, [following macro](https://github.com/vukasinmilosev
 ```
 sh doAllUnc_2018.sh
 ```
-**Note:** Currently, we use `powheg` and `Madgraph5` (at `NLO`) and `NNLOPS` (at `NNLO`) samples for this step.  
+**Note:** Currently, we use `powheg` and `Madgraph5` (at `NLO`) and `NNLOPS` (at `NNLO`) samples to be used as theory predictions for the measurements.  
 ## Interpolations of the theory uncertainties for `m(H)=125.38 GeV`
 Just like efficiencies and acceptances, the computed theory uncertainties are also required to be interpolated for `m(H)=125.38 GeV`. This is done by using the script [interpolate_differential_pred.py](https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/interpolate_differential_pred.py) and following commandline e.g. for `mass4l` observable:
 ```
