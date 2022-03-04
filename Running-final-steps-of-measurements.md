@@ -58,7 +58,7 @@ nohup python -u runHZZFiducialXS.py --obsName="mass4l" --obsBins="|105.0|140.0|"
 For `observed` measurement, `--calcSys` is replaced with `--unblind` in above commandlines.
 
 
-### Plotting the observed cross section as function of Center of mass energies (only for observed cross section)
+### Plotting the observed inclusive cross section as function of Center of mass energies (only for observed cross section)
 Inclusive cross section can be plotted as function center of mass energies i.e. at `7TeV`, `8TeV` and `13TeV` by following plotter:
 ```
 python plot_XS_vs_sqrts_Paper.py
@@ -66,3 +66,10 @@ python plot_XS_vs_sqrts_Paper.py
 
 In this script the, cross sections and the uncertainties are hard-coded and for `13TeV`, it is to be taken from `inclusive` measurement done with full Run2 as described in previous step. 
 **Note**: The theory cross sections at `12TeV` and `14TeV` are available for `125 GeV` and are scaled with ratio of `ggH` acceptance at `125.38GeV` to acceptance at `125 GeV`. The corresponding uncertainties are scaled with ratio of `NNLOPS` uncertainty at `125.38 GeV` to the one at `125 GeV`.
+
+### Plotting the impacts
+Impact plots for the differential observables can be plotted in the differential bins to see the impact of `nuisances` on the measured cross section. This can be done by running the respective `macros` in the `impacts` [directory](https://github.com/vukasinmilosevic/Fiducial_XS/tree/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/impacts). For example for `mass4l`:
+```
+sh impacts_125pt38_mass4l.sh
+```
+This will produce the impact plots for `toy` data. For the the `observed` data, in the respective macro, `-D toy_asimov --expectSignal 1` can be changed to `-D data_obs` and be run to see the impact plots.
