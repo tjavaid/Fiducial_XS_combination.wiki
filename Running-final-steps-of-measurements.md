@@ -6,7 +6,8 @@ python HZZPlots_80X_combine_2018.py
 ```
 This is run for `mass4l` observable and its yields can also be used for differential observables' datacards. Output of this step are *txt files for each channel with the `qqZZ`, `ggZZ` and `Z+X` background yields.
 
-Additionally, the values of the nuisances as can be seen in the [datacard](https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/xs_125.0_1bin_2018/hzz4l_2e2muS_13TeV_xs_inclusive_bin0.txt) e.g. `CMS_eff_m` etc. currently corresponds to `rereco` and should be changed when moving to `UL`.  
+Additionally, the values of the nuisances as can be seen in the [datacard](https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/xs_125.0_1bin_2018/hzz4l_2e2muS_13TeV_xs_inclusive_bin0.txt) e.g. `CMS_eff_m` currently corresponds to `rereco` and should be changed when moving to `UL`. 
+**Note**: Nuisances `QCDscale_ggVV`,`QCDscale_VV`,`pdf_gg`, `pdf_qqbar` and `kfactor_ggzz` are correlated among the `channels` and `years` would be same in the datacards as long as center of mass energy is same.
 
 In the [createXSWorkspace.py](https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/createXSworkspace.py#L144-L283) script takes as input the information about Higgs `shape pararmeterization` corresponding to a decay channel and `year`. Currently, these correspond to `rereco` samples which should be updated wit `UL` params. Further for the `observed` cross section in the workspace, this script requires as input data file produced after running [createdata.C](https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/createdata.C) which mainly requires `passedFullSelection` on the observables.
  
