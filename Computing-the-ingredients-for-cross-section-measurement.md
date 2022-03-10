@@ -62,4 +62,4 @@ For several observables in differential bins following macro can be used:
 sh interpolate_differential_pred_all_2018.sh
 ```
 
-**Note:** Since `NNLOPS` samples are not currently available for several mass points; therefore, `NNLOPS` theory uncertainties are scaled using `ggH` scaling factor as done here in the [script](https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/interpolate_differential_pred.py#L103). 
+**Note:** Since `NNLOPS` samples are not currently available for several mass points; therefore, `NNLOPS` theory uncertainties are scaled using `ggH` scaling factor as done here in the [script](https://github.com/vukasinmilosevic/Fiducial_XS/blob/CMSSW_10_X_Combine/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/interpolate_differential_pred.py#L103). Also the Madgraph5 numbers currently correspond to 125 GeV mass point. It can be included in the macro once its strategy to interpolate for 125.38 GeV is clarified. 
