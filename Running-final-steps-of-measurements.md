@@ -31,6 +31,7 @@ sh doAllObs_Full.sh
 ```
 
 Output of this step are likelihood scans, asimov fits, differential yields and final differential measurements' plots which are stored in `plots_${era}/${obsName}` directory. For example, for `mass4l` if we run for `2018` year only, the output will be stored in `plots_2018/mass4l/`.
+**Note**: The theory predictions for Madgraph5 currently correspond to 125 GeV mass point. Should be updated to 125.38 GeV in final plotting macro e.g. [here](https://github.com/vukasinmilosevic/Fiducial_XS/blob/4ed25d31d5cd36456523c4708e380f3b349813b1/FidXS_13TeV_2018_80X_preM19_newBinning_preApp/producePlots.py#L318) once the interpolation strategy is clarified as discussed earlier. 
 
 ## Running for final measurement (with observed data)
 To run for the final measurement with observed data, in above command lines, the argument `--calcSys` is replaced with `--unblind`, e.g. for `mass4l` observable for `2018` : 
